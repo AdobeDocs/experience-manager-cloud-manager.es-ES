@@ -14,13 +14,11 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: dac18093bc590afbd33e358582b3f1c703ce23e1
+source-git-commit: 4c1dca61c567664d247782accf2a73b548eff8d4
 workflow-type: tm+mt
-source-wordcount: 1640
-ht-degree: 36%
-
+source-wordcount: '1551'
+ht-degree: 37%
 ---
-
 # Navegar por la IU de Cloud Manager {#navigation}
 
 Descubra cómo está organizada la IU de Cloud Manager y cómo navegar para administrar sus programas y entornos.
@@ -59,14 +57,13 @@ El primero es el encabezado de Cloud Manager. El encabezado siempre está visibl
 
 | Área | Descripción |
 | --- | --- |
-| ![Mostrar icono de menú, hamburguesa](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ShowMenu_18_N.svg) | Menú desplegable que proporciona acceso a las fichas de partes específicas de un programa individual.<br>Para determinar el tipo de servicio que tiene su programa (AMS o AEMaaCS), consulte la [sección Tarjetas de programa](#program-cards) de este documento. |
+| Mostrar icono de menú, hamburguesa | Menú desplegable que proporciona acceso a las fichas de partes específicas de un programa individual.<br>Para determinar el tipo de servicio que tiene su programa (AMS o AEMaaCS), consulte la [sección Tarjetas de programa](#program-cards) de este documento. |
 | ![Icono rojo y blanco de Adobe](/help/getting-started/assets/AdobeLogoWhiteOnRed.svg) Cloud Manager | Haga clic para abrir la consola **Mis programas** de Cloud Manager, independientemente de su ubicación en Cloud Manager. |
 | *`Name of selected organization`* | El selector de organización muestra la organización en la que está conectado actualmente (en este ejemplo, *Foundation Internal*). Haga clic aquí para cambiar a otra organización si Adobe ID está asociado a varias organizaciones. |
 | ![Icono de comentarios](/help/getting-started/assets/AppComment.svg) Comentarios | Haga clic en para proporcionar comentarios a Adobe sobre Cloud Manager. |
-| ![icono del Asistente de IA](/help/getting-started/assets/AIChat.svg) | El asistente de IA ofrece una interfaz conversacional diseñada para agilizar la búsqueda de respuestas a sus consultas relacionadas con AEM. Ver [Asistente de IA](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/ai-in-aem/ai-assistant/ai-assistant-in-aem#) |
-| ![Icono de ayuda](https://spectrum.adobe.com/static/icons/workflow_18/Smock_HelpOutline_18_N.svg) | Haga clic en para proporcionar acceso rápido a los recursos de aprendizaje y asistencia. |
+| Icono de ayuda | Haga clic en para proporcionar acceso rápido a los recursos de aprendizaje y asistencia. |
 | ![Icono de campana blanca](/help/getting-started/assets/Bell.svg) | Haga clic para ver el número de [notificaciones](/help/using/notifications.md) incompletas asignadas actualmente |
-| ![Icono de aplicaciones](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) | Haga clic para desplazarse rápidamente entre la página de inicio de AEM y las soluciones de AEM |
+| Icono de aplicaciones | Haga clic para desplazarse rápidamente entre la página de inicio de AEM y las soluciones de AEM |
 | *`Dynamic Account icon`* | Haz clic en tu imagen de usuario para acceder a **Configuración de la cuenta** y **Configuración del programa**, o para cerrar la sesión.<br>Si elige no agregar una imagen de usuario, se asigna aleatoriamente un icono (como se ve en la imagen de la barra de herramientas anterior). |
 
 <!--
@@ -118,8 +115,8 @@ Puede utilizar las siguientes opciones de ordenación para encontrar rápidament
   * Fecha de creación
   * Nombre del programa
   * Estado
-* ![Icono de orden descendente](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderDown_18_N.svg) / ![Icono de orden ascendente](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderUp_18_N.svg) Ordene los programas hacia arriba o hacia abajo, respectivamente.
-* ![Icono de vista de cuadrícula clásica](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ClassicGridView_18_N.svg) / ![Icono o lista con viñetas de texto](https://spectrum.adobe.com/static/icons/workflow_18/Smock_TextBulleted_18_N.svg) Ver programas en forma de cuadrícula o lista, respectivamente.
+* Icono Ordenar hacia abajo / Ordenar hacia arriba: ordene los programas hacia arriba o hacia abajo, respectivamente.
+* Icono clásico de vista de cuadrícula / Icono o lista con viñetas de texto: vea programas en forma de cuadrícula o formulario de lista, respectivamente.
 
 #### Tarjetas de programa {#program-cards}
 
@@ -136,11 +133,11 @@ Una tarjeta o fila de una tabla representa cada programa, lo que proporciona una
 * Soluciones configuradas
 * Fecha de creación
 
-Haz clic en ![Icono de información](/help/getting-started/assets/Info.svg) para obtener acceso rápido a información adicional sobre el programa (útil en la vista de lista).
+Haga clic en Icono de información para obtener acceso rápido a información adicional sobre el programa (útil en la vista de lista).
 
 ![Ventana emergente de información en Cloud Manager AMS](/help/getting-started/assets/cloud-manager-information-view.png)
 
-Al hacer clic en el icono ![Más, los puntos suspensivos](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg) proporcionan acceso a acciones adicionales que puede realizar en el programa.
+Al hacer clic en el icono Más, los puntos suspensivos proporcionan acceso a acciones adicionales que puede realizar en el programa.
 
 ![Botón de puntos suspensivos para programas](/help/getting-started/assets/cloud-manager-program-ellipsis.png)
 
